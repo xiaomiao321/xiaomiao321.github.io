@@ -82,7 +82,7 @@ a.pf-gh:hover, .pf-links a:hover { border-color: currentColor; }
 <div class="pf-chips"><span class="pf-chip">nRF52832 BLE</span><span class="pf-chip">NNC6121</span><span class="pf-chip">4-layer and 6-layer PCB</span><span class="pf-chip">High-voltage layout</span><span class="pf-chip">EasyEDA scripting</span></div>
 <h3>Assembled boards, second revision</h3>
 <div class="pf-gal">
-<figure><img src="img/srtp2_main_real.jpg" alt="Assembled main board"><figcaption>Main board, hand-soldered and bench-tested: nRF52832 in the middle, USB-C charging at the top, sensor connectors at the bottom</figcaption></figure>
+<figure><img src="img/srtp2_main_real.jpg" alt="Assembled main board"><figcaption>Main board, hand-soldered and bench-tested: nRF52832 in the middle, sensor connectors at the top, USB-C charging and battery connector at the bottom</figcaption></figure>
 <figure><img src="img/srtp2_stim_real.jpg" alt="Assembled stimulation board"><figcaption>Stimulation board, hand-soldered and bench-tested: NNC6121 at the top left, boost inductor and electrode jack at the bottom</figcaption></figure>
 </div>
 <h3>Board renders, second revision</h3>
