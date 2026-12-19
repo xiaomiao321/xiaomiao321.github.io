@@ -69,6 +69,7 @@ a.pf-gh:hover, .pf-links a:hover { border-color: currentColor; }
 <div class="pf-grid">
 <a class="pf-card" href="#lamp"><img src="img/lamp_robot.jpg" alt="Lamp robot"><div><b>Desk Lamp Motor Controller</b><span class="pf-badge pf-ok">Board tested</span></div></a>
 <a class="pf-card" href="#temp"><img src="img/temp_v2_display.jpg" alt="Alarm controller"><div><b>PT100 Alarm Controller</b><span class="pf-badge pf-ok">Delivered</span></div></a>
+<a class="pf-card" href="#badge"><img src="img/badge_real.jpg" alt="Voice recorder badge board"><div><b>Voice Recorder Badge</b><span class="pf-badge pf-wip">Boards built</span></div></a>
 <a class="pf-card" href="#glove"><img src="img/srtp2_stim_top.jpg" alt="Stimulation board"><div><b>Tremor Glove Boards</b><span class="pf-badge pf-ok">v2 bench-tested</span></div></a>
 <a class="pf-card" href="#drone"><img src="img/drone.jpg" alt="Quadcopter"><div><b>Quadcopter Flight Controller</b><span class="pf-badge pf-wip">Bench-tested</span></div></a>
 <a class="pf-card" href="#clock"><img src="img/clock_front.jpg" alt="ESP32 clock"><div><b>ESP32-C3 IoT Clock</b><span class="pf-badge pf-ok">Completed</span></div></a>
@@ -141,6 +142,23 @@ a.pf-gh:hover, .pf-links a:hover { border-color: currentColor; }
 </ul>
 </div>
 </div>
+</div>
+
+<div class="pf-proj" id="badge">
+<h2>Wearable Voice Recorder Badge</h2>
+<div class="pf-meta">Contract project, Oct 2026 to present &nbsp; Team of two &nbsp; My part: hardware, enclosure and test firmware &nbsp; <span class="pf-badge pf-wip">5 units soldered, enclosure assembly next</span></div>
+<p>A badge-sized voice recorder built for a client. An nRF54L15 module runs the recorder and an ESP32-C6 module uploads recordings over Wi-Fi.</p>
+<div class="pf-chips"><span class="pf-chip">nRF54L15</span><span class="pf-chip">ESP32-C6</span><span class="pf-chip">nPM1300 PMIC</span><span class="pf-chip">PDM microphones</span><span class="pf-chip">E-paper</span><span class="pf-chip">NFC and Qi charging</span></div>
+<div class="pf-gal">
+<figure><img src="img/badge_real.jpg" alt="Assembled badge board, top side"><figcaption>Hand-soldered board, top side: ESP32-C6 module on the left, nRF54L15 module on the right, USB-C and battery pads at the bottom</figcaption></figure>
+</div>
+<h3>What I did</h3>
+<ul>
+<li>Chose the parts and drew the schematic, PCB and enclosure</li>
+<li>Power: nPM1300 charger and power rails, charging over USB-C or Qi wireless charging</li>
+<li>Peripherals: two PDM microphones, IMU, SD NAND, 3.7 inch e-paper display, NFC</li>
+<li>Hand-soldered 5 units and wrote the power-on test firmware</li>
+</ul>
 </div>
 
 <div class="pf-proj" id="glove">
