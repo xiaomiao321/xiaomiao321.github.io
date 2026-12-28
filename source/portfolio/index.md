@@ -69,6 +69,7 @@ a.pf-gh:hover, .pf-links a:hover { border-color: currentColor; }
 <div class="pf-grid">
 <a class="pf-card" href="#glove"><img src="img/srtp2_stim_real.jpg" alt="Stimulation board"><div><b>Tremor Glove Boards</b><span class="pf-badge pf-ok">v2 bench-tested</span></div></a>
 <a class="pf-card" href="#badge"><img src="img/badge_unit.jpg" alt="Assembled voice recorder badge"><div><b>Voice Recorder Badge</b><span class="pf-badge pf-ok">5 units assembled</span></div></a>
+<a class="pf-card" href="#breadboard"><img src="img/bb_rows.jpg" alt="Smart breadboard touch screen"><div><b>Smart Breadboard</b><span class="pf-badge pf-ok">Board verified</span></div></a>
 <a class="pf-card" href="#lamp"><img src="img/lamp_robot.jpg" alt="Lamp robot"><div><b>Desk Lamp Motor Controller</b><span class="pf-badge pf-ok">Board tested</span></div></a>
 <a class="pf-card" href="#temp"><img src="img/temp_v2_display.jpg" alt="Alarm controller"><div><b>PT100 Alarm Controller</b><span class="pf-badge pf-ok">Delivered</span></div></a>
 <a class="pf-card" href="#drone"><img src="img/drone.jpg" alt="Quadcopter"><div><b>Quadcopter Flight Controller</b><span class="pf-badge pf-wip">Bench-tested</span></div></a>
@@ -142,6 +143,27 @@ a.pf-gh:hover, .pf-links a:hover { border-color: currentColor; }
 <li>Hand-soldered and assembled 5 units into their enclosures</li>
 <li>Firmware for both chips: two-channel Opus recording to SD NAND that survives power loss, resumable Wi-Fi upload over HTTPS, USB firmware updates</li>
 <li>The server that receives the recordings, and its web page</li>
+</ul>
+</div>
+
+<div class="pf-proj" id="breadboard">
+<h2>Smart Breadboard with Software-Switched Rows</h2>
+<div class="pf-meta">Hardware Engineering Intern, PuraZone, Oct 2026 to Dec 2026 &nbsp; Part-time at a hardware startup in Hangzhou &nbsp; My part: hardware and firmware &nbsp; <span class="pf-badge pf-ok">Board built and verified</span></div>
+<p>A breadboard whose 16 rows are wired in software. From the touch screen, each row can be left open or connected to GND, 3.3 V, 5 V, an adjustable supply or a signal line, and the board can measure the voltage between any two rows.</p>
+<div class="pf-chips"><span class="pf-chip">ESP32-S3</span><span class="pf-chip">CH446Q crosspoint</span><span class="pf-chip">TPS2116 power mux</span><span class="pf-chip">INA219</span><span class="pf-chip">ESP-IDF</span><span class="pf-chip">LVGL</span></div>
+<div class="pf-gal">
+<figure><img src="img/bb_board.jpg" alt="Assembled breadboard controller board"><figcaption>Assembled board with the display removed; ESP32-S3 module at the lower left</figcaption></figure>
+<figure><img src="img/bb_rows.jpg" alt="Row page on the touch screen"><figcaption>Row page: the state of every row is shown on screen and by its LED</figcaption></figure>
+<figure><img src="img/bb_power.jpg" alt="Power page on the touch screen"><figcaption>Power page: 5 V, 3.3 V and adjustable rails with current limits and live readings</figcaption></figure>
+<figure><img src="img/bb_meter.jpg" alt="Meter page on the touch screen"><figcaption>Meter page: voltage between two rows</figcaption></figure>
+</div>
+<h3>What I did</h3>
+<ul>
+<li>Hardware: ESP32-S3, CH446Q crosspoint switch, 16 rows, 4 of them high-current through TPS2116 power muxes</li>
+<li>Power and sensing: DAC and op-amp adjustable 0 to 4.6 V supply, INA219 current sensing, current-limited 5 V and 3.3 V rails</li>
+<li>ESP-IDF firmware: drivers for the crosspoint switch, current monitors and DAC</li>
+<li>LVGL touch-screen interface with row, power, meter and settings pages</li>
+<li>Self-test at power-up that checks all 16 rows</li>
 </ul>
 </div>
 
